@@ -18,7 +18,7 @@ npm install @moorsyl/sdk
 import { Configuration, SMSApi, VerifyApi } from "@moorsyl/sdk";
 
 const config = new Configuration({
-  apiKey: "sk_live_...",
+  apiKey: "sk_...",
 });
 
 const sms = new SMSApi(config);
@@ -34,7 +34,7 @@ Requires a secret key (`sk_…`). See [API Keys](https://docs.moorsyl.com/api-ke
 ```typescript
 import { Configuration, SMSApi } from "@moorsyl/sdk";
 
-const config = new Configuration({ apiKey: "sk_live_..." });
+const config = new Configuration({ apiKey: "sk_..." });
 const sms = new SMSApi(config);
 
 const response = await sms.smsSend({
@@ -69,7 +69,7 @@ Use a publishable key (`pk_…`) so this code can run safely in a browser or mob
 ```typescript
 import { Configuration, VerifyApi } from "@moorsyl/sdk";
 
-const config = new Configuration({ apiKey: "pk_live_..." });
+const config = new Configuration({ apiKey: "pk_..." });
 const verify = new VerifyApi(config);
 ```
 
@@ -99,7 +99,7 @@ if (status === "approved") {
 import { Configuration, VerifyApi } from "@moorsyl/sdk";
 
 async function verifyPhoneNumber(phoneNumber: string, userCode: string) {
-  const config = new Configuration({ apiKey: "pk_live_..." });
+  const config = new Configuration({ apiKey: "pk_..." });
   const verify = new VerifyApi(config);
 
   // Step 1 — send the code
