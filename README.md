@@ -2,6 +2,7 @@
 
 Official TypeScript and JavaScript client for the [Moorsyl API](https://docs.moorsyl.com) — send SMS, verify phone numbers, and react to events in Mauritania.
 
+- Website — [Moorsyl, the SMS API for Mauritania](https://moorsyl.com)
 - Documentation — [docs.moorsyl.com](https://docs.moorsyl.com)
 - Source — [github.com/SoftwareSavants/moorsyl-typescript](https://github.com/SoftwareSavants/moorsyl-typescript)
 - npm — [@moorsyl/sdk](https://www.npmjs.com/package/@moorsyl/sdk)
